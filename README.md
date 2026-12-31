@@ -21,7 +21,9 @@
 
 ## Preview
 
-> Drop your 8–10s screen recording (`MP4`) directly here in GitHub's README editor so visitors see the real 60fps 3D shrine & QR morphing in motion.
+| Living QR 3D ? Scan Morph | Torii Gate & Bamboo Zen |
+| :---: | :---: |
+| <img src="./assets/preview-torii.gif" alt="HANAMI Living QR 3D Morph" width="100%" /> | <img src="./assets/preview-bamboo.gif" alt="HANAMI Bamboo Zen Courtyard" width="100%" /> |
 
 ## Four Living Nature QR Altars
 
