@@ -12,12 +12,8 @@
 </p>
 
 <p align="center">
-<strong>Explore a procedural 3D Japanese sakura shrine and turn any URL or text into living, scannable nature-themed QR codes — directly in the browser with zero external 3D asset files.</strong>
 </p>
 
-## Live Experience
-
-[**https://lysakr.github.io/hanami/**](https://www.google.com/search?q=https%3A%2F%2Flysakr.github.io%2Fhanami%2F)
 
 ## Preview
 
@@ -38,15 +34,15 @@ Every altar in HANAMI is built procedurally in Three.js with real-time **3D ↔ 
 
 ## Highlights
 
-* **Pure-JS ISO/IEC 18004 QR Encoder** — Zero external QR APIs. Encodes Byte mode (ECC Level M, Versions 1–10) instantaneously on-device (`src/qr/qrCore.js`).
+1. **Pure-JS ISO/IEC 18004 QR Encoder** — Zero external QR APIs. Encodes Byte mode (ECC Level M, Versions 1–10) instantaneously on-device (`src/qr/qrCore.js`).
 
-* **1024×1024 Washi-Paper PNG Export** — Downloads high-resolution scannable QR art on textured Japanese *washi* paper with a vermilion *hanko* (`花`) seal matching your chosen module shape (`stone`, `dot`, or 5-petal `petal`).
+2. **1024×1024 Washi-Paper PNG Export** — Downloads high-resolution scannable QR art on textured Japanese *washi* paper with a vermilion *hanko* (`花`) seal matching your chosen module shape (`stone`, `dot`, or 5-petal `petal`).
 
-* **Dynamic Atmosphere & Seasons** — Switch between **Siang / Senja / Malam** sky-dome shaders (with glowing *hotaru* fireflies and warm *chochin* paper lanterns at dusk/night) and **Spring / Summer / Autumn** foliage palettes.
+3. **Dynamic Atmosphere & Seasons** — Switch between **Siang / Senja / Malam** sky-dome shaders (with glowing *hotaru* fireflies and warm *chochin* paper lanterns at dusk/night) and **Spring / Summer / Autumn** foliage palettes.
 
-* **100% Procedural PBR & Audio** — All textures (vermilion lacquer, *shoji* screens, granite *tōrō* lanterns, bamboo culms, pond pebbles, alpha-cutout foliage) and pentatonic Web Audio SFX are synthesized in code.
+4. **100% Procedural PBR & Audio** — All textures (vermilion lacquer, *shoji* screens, granite *tōrō* lanterns, bamboo culms, pond pebbles, alpha-cutout foliage) and pentatonic Web Audio SFX are synthesized in code.
 
-* **Mobile-First Optimization** — Automatically detects touch devices (`IS_MOBILE`), scales pixel ratio/shadows/foliage density for smooth FPS, enables a **dual-thumb multi-touch analog virtual joystick**, and adapts the HUD with safe-area padding.
+5. **Mobile-First Optimization** — Automatically detects touch devices (`IS_MOBILE`), scales pixel ratio/shadows/foliage density for smooth FPS, enables a **dual-thumb multi-touch analog virtual joystick**, and adapts the HUD with safe-area padding.
 
 ## Controls
 
@@ -108,11 +104,3 @@ npm run preview
 
 
 ```
-
-### Adding Custom Background Music
-
-Drop an `.mp3` / `.ogg` track into `public/audio/` (for example `public/audio/bgm.mp3`) and wire it to `new Audio('./audio/bgm.mp3')` inside `src/audio/soundFX.js` — the top toolbar's `Mute` toggle is already ready for it.
-
-<p align="center">
-Crafted with Three.js, Vite, and procedural shaders by <a href="https://github.com/lysakr">@lysakr</a>
-</p>
