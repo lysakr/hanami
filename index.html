@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#1e1526" />
+  <title>HANAMI — 3D Japanese Living QR World</title>
+  <meta name="description" content="Explore a serene 3D Japanese sakura shrine and transform your links into living nature-themed QR codes (Sakura, Momiji, Koi &amp; Lotus, Bamboo Zen)." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="HANAMI — 3D Japanese Living QR World" />
+  <meta property="og:description" content="Interactive 3D Japanese sakura shrine &amp; living QR code generator in Three.js with Washi-paper PNG export." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="HANAMI — 3D Japanese Living QR World" />
+  <meta name="twitter:description" content="Interactive 3D Japanese sakura shrine &amp; living QR code generator in Three.js." />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+</head>
+<body>
+  <div id="canvas-wrap"></div>
+  <div id="reticle"></div>
+
+  <div id="top-left">
+    <div class="hud qr-bar">
+      <span class="brand-seal" aria-hidden="true">花</span>
+      <input id="qr-input" type="text" value="" placeholder="Masukkan URL atau teks..." aria-label="URL QR" />
+      <button id="btn-apply-qr" class="btn-accent">Terapkan</button>
+    </div>
+    <div class="pills" role="toolbar" aria-label="Kontrol Suasana">
+      <button id="btn-time" class="pill" title="Ganti waktu">Siang</button>
+      <button id="btn-season" class="pill" title="Ganti musim">Spring</button>
+      <button id="btn-audio" class="pill" title="Suara / Musik">Mute</button>
+      <button id="btn-fps-lock" class="pill" title="Mode Kamera FPS">FPS</button>
+    </div>
+  </div>
+
+  <div id="minimap-wrap">
+    <div id="minimap-card" class="hud" title="Map [M]">
+      <canvas id="minimap-canvas" width="220" height="220"></canvas>
+    </div>
+    <button id="btn-open-map" class="hud map-chip">Map [M]</button>
+  </div>
+
+  <div id="interact-prompt" class="hud">
+    <span class="key-cap">E</span>
+    <span id="prompt-title">Sakura Tree</span>
+  </div>
+
+  <div id="inspect-bar" class="hud">
+    <span id="inspect-zone-name">Sakura Tree</span>
+    <div class="slider-wrap">
+      <span>3D</span>
+      <input id="reveal-slider" type="range" min="0" max="100" value="100" aria-label="Transisi 3D ke 2D" />
+      <span>QR</span>
+    </div>
+    <button id="btn-module-style" class="pill">Bentuk: Batu</button>
+    <button id="btn-download-png" class="btn-accent">PNG 1024px</button>
+    <button id="btn-exit-inspect" class="pill">✕</button>
+  </div>
+
+  <div id="bottom-hud">
+    <div id="joystick-zone" class="hud" aria-label="Joystick Gerak">
+      <div class="joy-ring"></div>
+      <div id="joystick-knob"></div>
+    </div>
+    <div class="hud keys-mini">
+      <span><kbd>WASD</kbd> Jalan</span>
+      <span><kbd>Drag</kbd> Kamera</span>
+      <span><kbd>Klik Objek</kbd> Interaksi</span>
+      <span><kbd>E</kbd> Scan</span>
+      <span><kbd>M</kbd> Map</span>
+    </div>
+    <div class="hud dpad" aria-label="Kontrol Arah">
+      <div class="dpad-empty"></div>
+      <button class="dpad-btn" data-move="forward" aria-label="Maju">▲</button>
+      <div class="dpad-empty"></div>
+      <button class="dpad-btn" data-move="left" aria-label="Kiri">◀</button>
+      <button class="dpad-btn" data-move="backward" aria-label="Mundur">▼</button>
+      <button class="dpad-btn" data-move="right" aria-label="Kanan">▶</button>
+    </div>
+  </div>
+
+  <div id="map-modal">
+    <div class="hud map-sheet">
+      <div class="map-head">
+        <h2>Peta Altar QR</h2>
+        <button id="btn-close-map" class="close-btn" aria-label="Tutup">✕</button>
+      </div>
+      <div class="zone-grid" id="zone-grid"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="hud">QR updated</div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
+

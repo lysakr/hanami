@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#c9372c"/>
+  <rect x="8" y="8" width="48" height="48" rx="10" fill="none" stroke="#ffd8cc" stroke-opacity="0.55" stroke-width="2"/>
+  <text x="32" y="44" text-anchor="middle" font-size="34" font-family="serif" font-weight="700" fill="#fff7f2">花</text>
+</svg>
